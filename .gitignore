@@ -27,6 +27,7 @@ best_model/
 runs/
 outputs/
 logs/
+processor/
 
 # Jupyter
 .ipynb_checkpoints/
