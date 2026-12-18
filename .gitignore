@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset
+datasets/
+data/
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Training outputs
+best_model/
+runs/
+outputs/
+logs/
+
+# Jupyter
+.ipynb_checkpoints/

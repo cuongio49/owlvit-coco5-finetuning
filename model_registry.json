@@ -1,0 +1,100 @@
+{
+  "H1": {
+    "epoch": 13,
+    "type": "full",
+    "hashes": {
+      "config.json": "36208584c1a3a1e94ac89d39a4dbf6967a220945151e52065d06792ca1131064",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "model.safetensors": "07b48a9d03f9c9d13a2b3abca75da8f9746c513e165f58ff735d4dc5e47c8f4f",
+      "preprocessor_config.json": "72f87a29326ea4b3bb2e72197b6a62b7a0920b3449bc421eefb08a3824000a9d",
+      "special_tokens_map.json": "a83f5831a70d1d21c057186d35aaa504894103d24ee905baa99bc7e83ceb70ee",
+      "tokenizer.json": "e904b227dc942c1ce66ec29151446c6691fb144b5b27d95cf03ebf5ce6aba573",
+      "tokenizer_config.json": "aaa339276b96a1ea41b5715e00125583e4f632a1f0af91a1cc802c10ea7296ce",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+    }
+  },
+  "H2": {
+    "epoch": 15,
+    "type": "full",
+    "hashes": {
+      "config.json": "36208584c1a3a1e94ac89d39a4dbf6967a220945151e52065d06792ca1131064",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "model.safetensors": "8658d9bbc573b1ed2421e38c7a4136310d398a9abb42bfe5ddbfcd9f7f35d290",
+      "preprocessor_config.json": "72f87a29326ea4b3bb2e72197b6a62b7a0920b3449bc421eefb08a3824000a9d",
+      "special_tokens_map.json": "a83f5831a70d1d21c057186d35aaa504894103d24ee905baa99bc7e83ceb70ee",
+      "tokenizer.json": "e904b227dc942c1ce66ec29151446c6691fb144b5b27d95cf03ebf5ce6aba573",
+      "tokenizer_config.json": "aaa339276b96a1ea41b5715e00125583e4f632a1f0af91a1cc802c10ea7296ce",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+    }
+  },
+  "H1_R50": {
+    "epoch": 2,
+    "type": "full",
+    "hashes": {
+      "config.json": "36208584c1a3a1e94ac89d39a4dbf6967a220945151e52065d06792ca1131064",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "model.safetensors": "1a523554eb19ddb319ef8b23287c58e91daf9b8bc06e5f661bf693087b024c1e",
+      "preprocessor_config.json": "72f87a29326ea4b3bb2e72197b6a62b7a0920b3449bc421eefb08a3824000a9d",
+      "special_tokens_map.json": "a83f5831a70d1d21c057186d35aaa504894103d24ee905baa99bc7e83ceb70ee",
+      "tokenizer.json": "e904b227dc942c1ce66ec29151446c6691fb144b5b27d95cf03ebf5ce6aba573",
+      "tokenizer_config.json": "aaa339276b96a1ea41b5715e00125583e4f632a1f0af91a1cc802c10ea7296ce",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+    }
+  },
+  "H2_R50": {
+    "epoch": 15,
+    "type": "full",
+    "hashes": {
+      "config.json": "36208584c1a3a1e94ac89d39a4dbf6967a220945151e52065d06792ca1131064",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "model.safetensors": "08fc08c6127b21ad41b7853fbf8d28bd4a0481f7459e758ec2cb1b280d330b33",
+      "preprocessor_config.json": "72f87a29326ea4b3bb2e72197b6a62b7a0920b3449bc421eefb08a3824000a9d",
+      "special_tokens_map.json": "a83f5831a70d1d21c057186d35aaa504894103d24ee905baa99bc7e83ceb70ee",
+      "tokenizer.json": "e904b227dc942c1ce66ec29151446c6691fb144b5b27d95cf03ebf5ce6aba573",
+      "tokenizer_config.json": "aaa339276b96a1ea41b5715e00125583e4f632a1f0af91a1cc802c10ea7296ce",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+    }
+  },
+  "L2": {
+    "epoch": 8,
+    "type": "lora",
+    "hashes": {
+      "adapter_heads.pt": "489cc0e133e4472723132ce9009705e8045ca232b8001cbb704a157f56005cd2"
+    }
+  },
+  "L3": {
+    "epoch": 15,
+    "type": "lora",
+    "hashes": {
+      "adapter_heads.pt": "f58b88a62fee564e07ba591f867d61b895752b57747972adf8e2c6255955b7e5"
+    }
+  },
+  "H1_NEG": {
+    "epoch": 2,
+    "type": "full",
+    "hashes": {
+      "config.json": "e49c4211dd44a5441a513cdefc9862976706c93b0c8f06c8a653cc3fd005f33d",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "model.safetensors": "db90a256b81423d0c1692e08a0db59618c4ff3208edff1654beece2a52724479",
+      "preprocessor_config.json": "9f996516e325c59f3e4140c4c3c2a234163b9ccbb73916da8902774ebf165655",
+      "special_tokens_map.json": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6",
+      "tokenizer.json": "e904b227dc942c1ce66ec29151446c6691fb144b5b27d95cf03ebf5ce6aba573",
+      "tokenizer_config.json": "fe34b651bf01e591e60b550a864fbf94c24b1d16ffb999aefb58a19f65e85bae",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+    }
+  },
+  "H2_NEG": {
+    "epoch": 8,
+    "type": "full",
+    "hashes": {
+      "config.json": "e49c4211dd44a5441a513cdefc9862976706c93b0c8f06c8a653cc3fd005f33d",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "model.safetensors": "e630dc5828b53b8e9f393c6c34e252b4a705405aacddf0fea85f51d8c32c4ea4",
+      "preprocessor_config.json": "9f996516e325c59f3e4140c4c3c2a234163b9ccbb73916da8902774ebf165655",
+      "special_tokens_map.json": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6",
+      "tokenizer.json": "e904b227dc942c1ce66ec29151446c6691fb144b5b27d95cf03ebf5ce6aba573",
+      "tokenizer_config.json": "fe34b651bf01e591e60b550a864fbf94c24b1d16ffb999aefb58a19f65e85bae",
+      "vocab.json": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+    }
+  }
+}
