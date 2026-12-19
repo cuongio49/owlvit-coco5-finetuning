@@ -4,7 +4,7 @@ OWL-ViT Lab cho phép người dùng tải ảnh lên, nhập tên vật thể b
 
 **Kết quả chính.** Khi chỉ cập nhật 1,03% tham số, H1 phát hiện đúng 1.656 trong 3.670 đối tượng, so với 336 của mô hình gốc Z0. Đổi lại, số dự đoán thừa tăng từ 94 lên 2.609. L3 đạt **mAP cao nhất (19,99%)**, còn H1_NEG đạt **F1 cao nhất (43,20%)** ở ngưỡng tin cậy 0,25.
 
-![Kết quả Z0 với các khung dự đoán trên ảnh chai nhựa](docs/images/owlvit-detection.webp)
+![Kết quả Z0 với các khung dự đoán trên ảnh chai nhựa](docs/images/owlvit-detection.png)
 
 *OWL-ViT Lab hiển thị vị trí, tên lớp và điểm tin cậy của từng dự đoán. Trạng thái checkpoint trong ảnh thuộc máy chạy thử.*
 
